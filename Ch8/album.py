@@ -5,6 +5,7 @@ def make_album(artist, title, songs=None):
         album['songs'] = songs
     return album
 
+
 album1 = make_album('taylor swift', 'folklore')
 album2 = make_album('the beatles', 'abbey road')
 album3 = make_album('adele', '25')
