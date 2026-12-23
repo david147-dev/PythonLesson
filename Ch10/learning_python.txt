@@ -1,0 +1,5 @@
+In Python you can store values in variables.
+In Python you can use lists and dictionaries to organize data.
+In Python you can write functions to reuse code.
+In Python you can build classes to model real-world things.
+In Python you can import modules from the standard library.
